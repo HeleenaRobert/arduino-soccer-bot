@@ -1,0 +1,10 @@
+# Arduino Soccer Bot Requirements
+
+# Arduino IDE (Install from: https://www.arduino.cc/en/software)
+Arduino IDE >= 2.0.0
+
+# Libraries (install via Arduino IDE Library Manager if needed)
+- Servo (for optional kicker in advanced version)
+
+# Hardware Drivers:
+- CH340/Arduino USB Driver (if using compatible board)
